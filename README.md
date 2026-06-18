@@ -22,7 +22,7 @@ Carbon-Emission-Dashboard
 
 Then display it using:
 
-![Dashboard Preview](images/dashboard.png)
+![Dashboard Preview]("C:\Users\harde\OneDrive\Pictures\Screenshots\Screenshot 2026-06-18 230432.png")
 📊 Dashboard Features
 📌 KPI Cards
 Total Carbon Emissions
